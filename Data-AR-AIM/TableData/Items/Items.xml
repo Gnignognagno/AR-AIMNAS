@@ -1190,7 +1190,7 @@
 		<ubWeight>14</ubWeight>
 		<ItemSize>576</ItemSize>
 		<usPrice>1700</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_ROF>12</BR_ROF>
@@ -4045,7 +4045,7 @@
 		<ItemSize>869</ItemSize>
 		<ItemSizeBonus>2</ItemSizeBonus>
 		<usPrice>750</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
@@ -4090,7 +4090,7 @@
 		<ItemSize>882</ItemSize>
 		<ItemSizeBonus>1</ItemSizeBonus>
 		<usPrice>2000</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -4149,7 +4149,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>850</ItemSize>
 		<usPrice>100</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>5</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -4814,7 +4814,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>856</ItemSize>
 		<usPrice>650</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -81276,9 +81276,9 @@ the globe.</szItemDesc>
 		<uiIndex>4046</uiIndex>
 		<szItemName>Bulldog</szItemName>
 		<szLongItemName>Charter Arms Bulldog</szLongItemName>
-		<szItemDesc>A .44 snubnose.</szItemDesc>
+		<szItemDesc>A .44 snub nose revolver.</szItemDesc>
 		<szBRName>Charter Arms Bulldog</szBRName>
-		<szBRDesc>By the mid-1980s, more than half a million units of the Bulldog had been produced and nearly 37,000 were being manufactured every year, making it one of the mot popular .44 snubnose revolvers.</szBRDesc>
+		<szBRDesc>By the mid-1980s, more than half a million units of the Bulldog had been produced and nearly 37,000 were being manufactured every year, making it one of the most popular .44 snub nose revolvers.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4046</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -84053,7 +84053,7 @@ the globe.</szItemDesc>
 		<szLongItemName>B&amp;T VP9</szLongItemName>
 		<szItemDesc>Clearly based on the Welrod, the VP9 is a very quiet, albeit slow gun.</szItemDesc>
 		<szBRName>B&amp;T VP9</szBRName>
-		<szBRDesc>B&amp;T has recognized the need for law enforcement, veterinary services and hunters to have a very quiet pistol for putting down injured animals and wounded game. In many cases, such animals cannot be approached safely, with instances of them panicing, attacking and even killing humans.</szBRDesc>
+		<szBRDesc>B&amp;T has recognized the need for law enforcement, veterinary services and hunters to have a very quiet pistol for putting down injured animals and wounded game.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4137</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -86254,10 +86254,10 @@ the globe.</szItemDesc>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4194</uiIndex>
-		<szItemName>Tangfolio Force</szItemName>
-		<szLongItemName>Tangfolio Force</szLongItemName>
+		<szItemName>Tanfoglio Force</szItemName>
+		<szLongItemName>Tanfoglio Force</szLongItemName>
 		<szItemDesc>The Tanfoglio Force, also known as Force 99 is a modified clone of the Czech CZ-75/CZ-85 semi-automatic pistol in 10mm Auto.</szItemDesc>
-		<szBRName>Tangfolio Force</szBRName>
+		<szBRName>Tanfoglio Force</szBRName>
 		<szBRDesc>The Tanfoglio Force, also known as Force 99 is a modified clone of the Czech CZ-75/CZ-85 semi-automatic pistol in 10mm Auto.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4194</ubClassIndex>
@@ -86604,7 +86604,7 @@ the globe.</szItemDesc>
 		<szLongItemName>S&amp;W M645</szLongItemName>
 		<szItemDesc>This Smith &amp; Wesson handgun is chambered for .45 ACP.</szItemDesc>
 		<szBRName>S&amp;W M645</szBRName>
-		<szBRDesc>The Smith &amp; Wesson Model 645 became quite popular thanks to it's use in Miami Vice. A true competitor to the old and trusted M1911.</szBRDesc>
+		<szBRDesc>The Smith &amp; Wesson Model 645 became quite popular thanks to its use in Miami Vice. A true competitor to the old and trusted M1911.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4205</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -86717,7 +86717,7 @@ the globe.</szItemDesc>
 		<szLongItemName>AMT Hardballer</szLongItemName>
 		<szItemDesc>The Hardballer Longslide is a clone of the trusted M1911, but with a long 7 inch barrel.</szItemDesc>
 		<szBRName>AMT Hardballer</szBRName>
-		<szBRDesc>The Hardballer Longslide is a clone of the trusted M1911, but with a long 7 inch barrel.It's no Phased plasma rifle in the 40-watt range, but the Terminator still liked it.</szBRDesc>
+		<szBRDesc>The Hardballer Longslide is a clone of the trusted M1911, but with a long 7-inch barrel. It's no Phased plasma rifle in the 40-watt range, but the Terminator still liked it.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4210</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -88742,9 +88742,9 @@ the globe.</szItemDesc>
 		<uiIndex>4296</uiIndex>
 		<szItemName>FA Convert</szItemName>
 		<szLongItemName>Franklin Armory Convert</szLongItemName>
-		<szItemDesc>The “Convert” is 12 gauge conversion designed for the Beretta Model 92/96.  The 12 gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szItemDesc>
+		<szItemDesc>The “Convert” is 12-gauge conversion designed for the Beretta Model 92/96.  The 12-gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szItemDesc>
 		<szBRName>Franklin Armory Convert</szBRName>
-		<szBRDesc>The “Convert” is 12 gauge conversion designed for the Taurus and Beretta Model 92/96.  The 12 gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szBRDesc>
+		<szBRDesc>The “Convert” is 12-gauge conversion designed for the Taurus and Beretta Model 92/96. The 12-gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4296</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -89276,6 +89276,7 @@ the globe.</szItemDesc>
 			<PercentCap>-5</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4309</uiIndex>
@@ -89383,6 +89384,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4311</uiIndex>
@@ -89668,6 +89670,7 @@ the globe.</szItemDesc>
 			<PercentCap>-5</PercentCap>
 			<PercentCounterForceAccuracy>-3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4317</uiIndex>
@@ -89770,6 +89773,7 @@ the globe.</szItemDesc>
 			<PercentCap>-4</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4319</uiIndex>
@@ -90017,6 +90021,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4324</uiIndex>
@@ -90323,6 +90328,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>9</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4330</uiIndex>
@@ -90520,6 +90526,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4343</uiIndex>
@@ -90619,6 +90626,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4345</uiIndex>
@@ -90721,6 +90729,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4347</uiIndex>
@@ -91025,6 +91034,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>-6</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4353</uiIndex>
@@ -91127,6 +91137,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCap>-5</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4355</uiIndex>
@@ -91229,6 +91240,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4357</uiIndex>
@@ -91365,6 +91377,7 @@ the globe.</szItemDesc>
 			<PercentCap>-6</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4363</uiIndex>
@@ -91469,6 +91482,7 @@ the globe.</szItemDesc>
 			<PercentCap>-1</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4365</uiIndex>
@@ -91591,6 +91605,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>9</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4369</uiIndex>
@@ -91730,6 +91745,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4375</uiIndex>
@@ -91831,6 +91847,7 @@ the globe.</szItemDesc>
 			<FlatAim>-1</FlatAim>
 			<PercentCounterForceAccuracy>9</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4377</uiIndex>
@@ -92247,6 +92264,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4393</uiIndex>
@@ -92428,9 +92446,9 @@ the globe.</szItemDesc>
 		<uiIndex>4400</uiIndex>
 		<szItemName>CMMG 7.3</szItemName>
 		<szLongItemName>CMMG 7.3</szLongItemName>
-		<szItemDesc>You will forget the Desert Eagle and any "highpower" revolvers when you have shot with this one.</szItemDesc>
+		<szItemDesc>You will forget the Desert Eagle and any "high-power" revolvers when you have shot with this one.</szItemDesc>
 		<szBRName>CMMG 7.3</szBRName>
-		<szBRDesc>New CMMG 7.3"Pistol w/Four Rail. Features a chrome lined 1/7" twist, 5.56mm barrel. Other features include feed cut ramp, padded pistol buffer assy, sling adapter, and T marked receiver. Lifetime warranty.</szBRDesc>
+		<szBRDesc>New CMMG 7.3"Pistol w/Four Rail. Features a chrome lined 1/7" twist, 5.56mm barrel. Other features include feed cut ramp, padded pistol buffer assist, sling adapter and T marked receiver. Lifetime warranty.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4400</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -92567,6 +92585,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4403</uiIndex>
@@ -92669,6 +92688,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4405</uiIndex>
@@ -92910,6 +92930,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4410</uiIndex>
@@ -93009,6 +93030,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4412</uiIndex>
@@ -93112,6 +93134,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4414</uiIndex>
@@ -93300,6 +93323,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>1</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4418</uiIndex>
@@ -93403,6 +93427,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4420</uiIndex>
@@ -93504,6 +93529,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4422</uiIndex>
@@ -93592,6 +93618,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>4</PercentMaxCounterForce>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4424</uiIndex>
@@ -93785,6 +93812,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4428</uiIndex>
@@ -93888,6 +93916,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4430</uiIndex>
@@ -93991,6 +94020,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4432</uiIndex>
@@ -94093,6 +94123,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4434</uiIndex>
@@ -94192,6 +94223,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4436</uiIndex>
@@ -94294,6 +94326,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4438</uiIndex>
@@ -94395,6 +94428,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4440</uiIndex>
@@ -94599,6 +94633,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4444</uiIndex>
@@ -94704,6 +94739,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4446</uiIndex>
@@ -94906,6 +94942,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4450</uiIndex>
@@ -95005,6 +95042,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4452</uiIndex>
@@ -95199,6 +95237,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4456</uiIndex>
@@ -95295,6 +95334,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4458</uiIndex>
@@ -95742,9 +95782,9 @@ the globe.</szItemDesc>
 		<uiIndex>4467</uiIndex>
 		<szItemName>Kommando</szItemName>
 		<szLongItemName>Kommando LDP</szLongItemName>
-		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with it’s Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
+		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with its Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
 		<szBRName>Kommando LDP</szBRName>
-		<szBRDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with it’s Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szBRDesc>
+		<szBRDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with its Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4467</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -95790,7 +95830,7 @@ the globe.</szItemDesc>
 		<uiIndex>4468</uiIndex>
 		<szItemName>Kommando</szItemName>
 		<szLongItemName>Kommando LDP - folded</szLongItemName>
-		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with it’s Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
+		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with its Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
 		<szBRName>Kommando LDP - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -95834,6 +95874,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4469</uiIndex>
@@ -95935,6 +95976,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4471</uiIndex>
@@ -96132,6 +96174,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4475</uiIndex>
@@ -96326,6 +96369,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4483</uiIndex>
@@ -96427,6 +96471,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4485</uiIndex>
@@ -96671,6 +96716,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4493</uiIndex>
@@ -96879,6 +96925,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4503</uiIndex>
@@ -97029,6 +97076,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4506</uiIndex>
@@ -97130,6 +97178,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4508</uiIndex>
@@ -97326,6 +97375,7 @@ the globe.</szItemDesc>
 			<PercentCap>-3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4512</uiIndex>
@@ -97674,6 +97724,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>8</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4523</uiIndex>
@@ -97776,6 +97827,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4525</uiIndex>
@@ -97877,6 +97929,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4527</uiIndex>
@@ -98177,6 +98230,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4538</uiIndex>
@@ -98301,6 +98355,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4543</uiIndex>
@@ -98429,6 +98484,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4548</uiIndex>
@@ -98533,6 +98589,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4550</uiIndex>
@@ -98975,6 +99032,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4563</uiIndex>
@@ -99078,6 +99136,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4565</uiIndex>
@@ -99497,6 +99556,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4576</uiIndex>
@@ -99738,6 +99798,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4581</uiIndex>
@@ -99888,6 +99949,7 @@ the globe.</szItemDesc>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4584</uiIndex>
@@ -100389,6 +100451,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4603</uiIndex>
@@ -100630,6 +100693,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4608</uiIndex>
@@ -100731,6 +100795,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4610</uiIndex>
@@ -100836,6 +100901,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4612</uiIndex>
@@ -101651,6 +101717,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4643</uiIndex>
@@ -101750,6 +101817,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4645</uiIndex>
@@ -101898,6 +101966,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4648</uiIndex>
@@ -102180,6 +102249,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4656</uiIndex>
@@ -102264,6 +102334,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4658</uiIndex>
@@ -102666,7 +102737,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Winchester 1895</szLongItemName>
 		<szItemDesc>A sturdy lever-action rifle in .30-40 Krag.</szItemDesc>
 		<szBRName>Winchester 1895</szBRName>
-		<szBRDesc>The United States ordered 10,000 in caliber .30/40 Krag for the Spanish–American War, but the war ended before they arrived at the front.</szBRDesc>
+		<szBRDesc>The United States ordered 10,000 in caliber .30-40 Krag for the Spanish American War, but the war ended before they arrived at the front.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4681</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103417,6 +103488,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>8</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4707</uiIndex>
@@ -103490,7 +103562,7 @@ the globe.</szItemDesc>
 		<szLongItemName>DeLisle Carbine</szLongItemName>
 		<szItemDesc>A special silenced .45 ACP bolt-action carbine.</szItemDesc>
 		<szBRName>DeLisle Carbine</szBRName>
-		<szBRDesc>This is a rare collector's item. Only very few of this special operations silenced bolt.action carbine were manufactured.</szBRDesc>
+		<szBRDesc>This is a rare collector's item. Only very few of this special operation silenced bolt action carbine were manufactured.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4711</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103878,7 +103950,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Winchester Model 1907</szLongItemName>
 		<szItemDesc>A semi-automatic rifle chambered in .357 Magnum,</szItemDesc>
 		<szBRName>Winchester Model 1907</szBRName>
-		<szBRDesc>A vintage magazine fed, semi-automatic rifle chambered in .357 Magnum, The 1907 proved it's worth in trench fights in WW I.</szBRDesc>
+		<szBRDesc>A vintage magazine fed, semi-automatic rifle chambered in .357 Magnum. The 1907 proved its worth in trench fights in WW I.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4723</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103916,7 +103988,7 @@ the globe.</szItemDesc>
 		<uiIndex>4724</uiIndex>
 		<szItemName>Winchester 1907 FA</szItemName>
 		<szLongItemName>Winchester Model 1907 FA</szLongItemName>
-		<szItemDesc>Like the French did in WW I with a shipment of over 2000 of the M1907, this vintage trench rifle has been coonverted to full auto.</szItemDesc>
+		<szItemDesc>Like the French did in WW I with a shipment of over 2000 of the M1907, this vintage trench rifle has been converted to full auto.</szItemDesc>
 		<szBRName>Winchester Model 1907 FA</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -104571,6 +104643,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4746</uiIndex>
@@ -104756,6 +104829,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4750</uiIndex>
@@ -104763,7 +104837,7 @@ the globe.</szItemDesc>
 		<szLongItemName>BMS Milcam</szLongItemName>
 		<szItemDesc>The Milcam is a military standard bolt-action rifle available in 5.56×45mm.</szItemDesc>
 		<szBRName>BMS Milcam</szBRName>
-		<szBRDesc>The Milcam is a military standard bolt-action rifle available in 5.56×45mm. It is etremely robust, simple to operate and clean, making it the perfect option for situations in which a selective-rifle is neither necessary nor practical.</szBRDesc>
+		<szBRDesc>The Milcam is a military standard bolt-action rifle available in 5.56×45mm. It is extremely robust, simple to operate and clean, making it the perfect option for situations in which a selective-fire rifle is neither necessary nor practical.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4750</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -105049,9 +105123,9 @@ the globe.</szItemDesc>
 		<uiIndex>4757</uiIndex>
 		<szItemName>MR1</szItemName>
 		<szLongItemName>Benelli MR1</szLongItemName>
-		<szItemDesc>Benelli's entry into the market for tacicool black rifles.</szItemDesc>
+		<szItemDesc>Benelli's entry into the market for tacticool black rifles.</szItemDesc>
 		<szBRName>Benelli MR1</szBRName>
-		<szBRDesc>Benelli's entry into the market for tacicool black rifles.</szBRDesc>
+		<szBRDesc>Benelli's entry into the market for tacticool black rifles.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4757</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -105089,9 +105163,9 @@ the globe.</szItemDesc>
 		<uiIndex>4758</uiIndex>
 		<szItemName>Remington SPS</szItemName>
 		<szLongItemName>Remington SPS</szLongItemName>
-		<szItemDesc>A decent bolt-action hunting rifle, the Remington SPS is known for it's reliability and accuracy.</szItemDesc>
+		<szItemDesc>A decent bolt-action hunting rifle, the Remington SPS is known for its reliability and accuracy.</szItemDesc>
 		<szBRName>Remington SPS</szBRName>
-		<szBRDesc>A decent bolt-action hunting rifle, the Remington SPS is known for it's reliability and accuracy.</szBRDesc>
+		<szBRDesc>A decent bolt-action hunting rifle, the Remington SPS is known for its reliability and accuracy.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4758</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -107128,6 +107202,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4824</uiIndex>
@@ -107868,6 +107943,7 @@ the globe.</szItemDesc>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4844</uiIndex>
@@ -108053,6 +108129,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>8</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4850</uiIndex>
@@ -110466,6 +110543,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentBase>-2</PercentBase>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4931</uiIndex>
@@ -110598,6 +110676,7 @@ the globe.</szItemDesc>
 			<PercentCap>-3</PercentCap>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4934</uiIndex>
@@ -112136,6 +112215,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentBase>-2</PercentBase>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5004</uiIndex>
@@ -112613,6 +112693,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5023</uiIndex>
@@ -113948,6 +114029,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5083</uiIndex>
@@ -114170,6 +114252,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5093</uiIndex>
@@ -114509,6 +114592,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5104</uiIndex>
@@ -114599,6 +114683,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5106</uiIndex>
@@ -114786,6 +114871,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5110</uiIndex>
@@ -114929,6 +115015,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5113</uiIndex>
@@ -115026,6 +115113,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5115</uiIndex>
@@ -115121,6 +115209,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5117</uiIndex>
@@ -115214,6 +115303,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5119</uiIndex>
@@ -115313,6 +115403,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5121</uiIndex>
@@ -115410,6 +115501,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5123</uiIndex>
@@ -115599,6 +115691,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5127</uiIndex>
@@ -115698,6 +115791,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5129</uiIndex>
@@ -115879,6 +115973,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>1</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5133</uiIndex>
@@ -117011,6 +117106,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5163</uiIndex>
@@ -117109,6 +117205,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5165</uiIndex>
@@ -117299,6 +117396,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5169</uiIndex>
@@ -117395,6 +117493,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5171</uiIndex>
@@ -117585,6 +117684,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5175</uiIndex>
@@ -117681,6 +117781,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5177</uiIndex>
@@ -117777,6 +117878,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5179</uiIndex>
@@ -117872,6 +117974,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5181</uiIndex>
@@ -117968,6 +118071,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5183</uiIndex>
@@ -118062,6 +118166,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5185</uiIndex>
@@ -118201,6 +118306,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5188</uiIndex>
@@ -118342,6 +118448,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5191</uiIndex>
@@ -118440,6 +118547,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5193</uiIndex>
@@ -118536,6 +118644,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5195</uiIndex>
@@ -118634,6 +118743,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5197</uiIndex>
@@ -118728,6 +118838,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5199</uiIndex>
@@ -119018,6 +119129,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5205</uiIndex>
@@ -119119,6 +119231,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5207</uiIndex>
@@ -119220,6 +119333,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5209</uiIndex>
@@ -119315,6 +119429,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5211</uiIndex>
@@ -119410,6 +119525,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5213</uiIndex>
@@ -119503,6 +119619,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5215</uiIndex>
@@ -119598,6 +119715,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5217</uiIndex>
@@ -119691,6 +119809,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5219</uiIndex>
@@ -119790,6 +119909,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5221</uiIndex>
@@ -119887,6 +120007,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5223</uiIndex>
@@ -120027,6 +120148,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5226</uiIndex>
@@ -120168,6 +120290,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5229</uiIndex>
@@ -120309,6 +120432,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5232</uiIndex>
@@ -120449,6 +120573,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5235</uiIndex>
@@ -120590,6 +120715,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5238</uiIndex>
@@ -120731,6 +120857,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5241</uiIndex>
@@ -120948,6 +121075,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>1</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5248</uiIndex>
@@ -121048,6 +121176,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>8</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5250</uiIndex>
@@ -121147,6 +121276,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5252</uiIndex>
@@ -121246,6 +121376,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5254</uiIndex>
@@ -121347,6 +121478,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5256</uiIndex>
@@ -121446,6 +121578,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5258</uiIndex>
@@ -121733,6 +121866,7 @@ the globe.</szItemDesc>
 			<PercentBase>-4</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5264</uiIndex>
@@ -121828,6 +121962,7 @@ the globe.</szItemDesc>
 			<PercentBase>-4</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5266</uiIndex>
@@ -121977,6 +122112,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5269</uiIndex>
@@ -122078,6 +122214,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5271</uiIndex>
@@ -123679,6 +123816,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>10</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5305</uiIndex>
@@ -123868,6 +124006,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5309</uiIndex>
@@ -124151,6 +124290,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5315</uiIndex>
@@ -124252,6 +124392,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5317</uiIndex>
@@ -124351,6 +124492,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5319</uiIndex>
@@ -124538,6 +124680,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5323</uiIndex>
@@ -124633,6 +124776,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5325</uiIndex>
@@ -124824,6 +124968,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5329</uiIndex>
@@ -124922,6 +125067,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5331</uiIndex>
@@ -125107,6 +125253,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5335</uiIndex>
@@ -125200,6 +125347,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5337</uiIndex>
@@ -125881,6 +126029,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5354</uiIndex>
@@ -126067,6 +126216,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5358</uiIndex>
@@ -126210,6 +126360,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5361</uiIndex>
@@ -126348,6 +126499,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5364</uiIndex>
@@ -126441,6 +126593,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5366</uiIndex>
@@ -126536,6 +126689,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5368</uiIndex>
@@ -126629,6 +126783,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5370</uiIndex>
@@ -126817,6 +126972,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5374</uiIndex>
@@ -126914,6 +127070,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5376</uiIndex>
@@ -127011,6 +127168,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5378</uiIndex>
@@ -127108,6 +127266,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5380</uiIndex>
@@ -127301,6 +127460,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5384</uiIndex>
@@ -127400,6 +127560,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5386</uiIndex>
@@ -127499,6 +127660,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5388</uiIndex>
@@ -127779,6 +127941,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5394</uiIndex>
@@ -127921,6 +128084,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5397</uiIndex>
@@ -128106,6 +128270,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5401</uiIndex>
@@ -128292,6 +128457,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5405</uiIndex>
@@ -128476,6 +128642,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5409</uiIndex>
@@ -128616,6 +128783,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5412</uiIndex>
@@ -128711,6 +128879,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5414</uiIndex>
@@ -128807,6 +128976,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5416</uiIndex>
@@ -129109,6 +129279,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5423</uiIndex>
@@ -129206,6 +129377,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5425</uiIndex>
@@ -129300,6 +129472,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5427</uiIndex>
@@ -129396,6 +129569,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5429</uiIndex>
@@ -129491,6 +129665,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5431</uiIndex>
@@ -129639,6 +129814,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5434</uiIndex>
@@ -129875,6 +130051,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5440</uiIndex>
@@ -129970,6 +130147,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5442</uiIndex>
@@ -130066,6 +130244,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5444</uiIndex>
@@ -130390,6 +130569,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5451</uiIndex>
@@ -130632,6 +130812,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5456</uiIndex>
@@ -130731,6 +130912,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5458</uiIndex>
@@ -130827,6 +131009,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5460</uiIndex>
@@ -130922,6 +131105,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5462</uiIndex>
@@ -131018,6 +131202,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5464</uiIndex>
@@ -131540,6 +131725,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5475</uiIndex>
@@ -131636,6 +131822,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5477</uiIndex>
@@ -131731,6 +131918,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5479</uiIndex>
@@ -131827,6 +132015,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5481</uiIndex>
@@ -131928,6 +132117,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5483</uiIndex>
@@ -132023,6 +132213,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5485</uiIndex>
@@ -132400,6 +132591,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5493</uiIndex>
@@ -132544,6 +132736,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5496</uiIndex>
@@ -132737,6 +132930,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5500</uiIndex>
@@ -132940,6 +133134,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5504</uiIndex>
@@ -133496,6 +133691,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5519</uiIndex>
@@ -133674,6 +133870,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5524</uiIndex>
@@ -133781,6 +133978,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5526</uiIndex>
@@ -133889,6 +134087,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5528</uiIndex>
@@ -134064,6 +134263,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5533</uiIndex>
@@ -134168,6 +134368,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5535</uiIndex>
@@ -134816,6 +135017,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5555</uiIndex>
@@ -135480,6 +135682,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5568</uiIndex>
@@ -137266,12 +137469,13 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5613</uiIndex>
 		<szItemName>M4 Super 90</szItemName>
 		<szLongItemName>Benelli M4 Super 90</szLongItemName>
-		<szItemDesc>The M4 is a high quality, very versatile shotgun, and is very popular as a police weapon, and as a civilian weapon for self defense.</szItemDesc>
+		<szItemDesc>The M4 is a high quality, very versatile shotgun, and is very popular as a police weapon, and as a civilian weapon for self-defense.</szItemDesc>
 		<szBRName>Benelli M4 Super 90</szBRName>
 		<szBRDesc>The M4 uses an inertia recoil semi-automatic system which allows to the shooter to lock the semi-automatic action and switch to the manually operated pump-action mode and back in the matter of seconds.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -137937,6 +138141,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5627</uiIndex>
@@ -138166,6 +138371,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5633</uiIndex>
@@ -138220,6 +138426,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5634</uiIndex>
@@ -138278,6 +138485,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5635</uiIndex>
@@ -138383,6 +138591,7 @@ the globe.</szItemDesc>
 			<PercentCap>7</PercentCap>
 			<PercentTargetTrackingSpeed>4</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5637</uiIndex>
@@ -138486,6 +138695,7 @@ the globe.</szItemDesc>
 			<PercentCap>8</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5639</uiIndex>
@@ -138792,6 +139002,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5645</uiIndex>
@@ -138895,6 +139106,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5647</uiIndex>
@@ -139049,6 +139261,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentTargetTrackingSpeed>4</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5650</uiIndex>
@@ -139462,6 +139675,7 @@ the globe.</szItemDesc>
 			<PercentCap>14</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5668</uiIndex>
@@ -139509,6 +139723,7 @@ the globe.</szItemDesc>
 			<PercentCap>12</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5669</uiIndex>
@@ -139558,6 +139773,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5670</uiIndex>
@@ -139607,6 +139823,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5671</uiIndex>
@@ -139655,6 +139872,7 @@ the globe.</szItemDesc>
 			<PercentCap>10</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5672</uiIndex>
@@ -139704,6 +139922,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5673</uiIndex>
@@ -139752,6 +139971,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5674</uiIndex>
@@ -139802,6 +140022,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5675</uiIndex>
@@ -139911,6 +140132,7 @@ the globe.</szItemDesc>
 			<PercentCap>10</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5678</uiIndex>
@@ -139964,6 +140186,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5679</uiIndex>
@@ -140022,6 +140245,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5680</uiIndex>
@@ -140089,6 +140313,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5683</uiIndex>
@@ -140138,6 +140363,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5684</uiIndex>
@@ -140193,6 +140419,7 @@ the globe.</szItemDesc>
 			<PercentCap>8</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5685</uiIndex>
@@ -140242,6 +140469,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5686</uiIndex>
@@ -140291,6 +140519,7 @@ the globe.</szItemDesc>
 			<PercentCap>14</PercentCap>
 			<PercentTargetTrackingSpeed>4</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5687</uiIndex>
@@ -140340,6 +140569,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5688</uiIndex>
@@ -140389,6 +140619,7 @@ the globe.</szItemDesc>
 			<PercentCap>16</PercentCap>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5689</uiIndex>
@@ -140447,6 +140678,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>10</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>10</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5690</uiIndex>
@@ -140497,6 +140729,7 @@ the globe.</szItemDesc>
 			<PercentCap>10</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5691</uiIndex>
@@ -140609,6 +140842,7 @@ the globe.</szItemDesc>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5693</uiIndex>
@@ -140720,6 +140954,7 @@ the globe.</szItemDesc>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5695</uiIndex>
@@ -146204,6 +146439,7 @@ the globe.</szItemDesc>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5888</uiIndex>
