@@ -81960,9 +81960,9 @@ the globe.</szItemDesc>
 		<uiIndex>4066</uiIndex>
 		<szItemName>LHC</szItemName>
 		<szLongItemName>Ladies Home Companion</szLongItemName>
-		<szItemDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly imprectical and terrible to reload, it also packs a lot of overpenetration.</szItemDesc>
+		<szItemDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly impractical and terrible to reload, but it also packs a lot of overpenetration.</szItemDesc>
 		<szBRName>Ladies Home Companion</szBRName>
-		<szBRDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly imprectical and terrible to reload, it also packs a lot of overpenetration.</szBRDesc>
+		<szBRDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly impractical and terrible to reload, but it also packs a lot of overpenetration.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4066</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -90231,7 +90231,7 @@ the globe.</szItemDesc>
 		<szLongItemName>ST CPW 9</szLongItemName>
 		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9×19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7×28mm or 4.6×30mm.</szItemDesc>
 		<szBRName>ST CPW 9</szBRName>
-		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9×19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7×28mm or 4.6×30mm.</szBRDesc>
+		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9×19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4328</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -91384,7 +91384,7 @@ the globe.</szItemDesc>
 		<szItemName>KRISS</szItemName>
 		<szLongItemName>KRISS Super V</szLongItemName>
 		<szItemDesc>The KRISS Super V is a new generation PDW with a very high rate of fire. Due to a new recoil system it is very easy to control during burst fire.</szItemDesc>
-		<szBRName>KRISSSuper V</szBRName>
+		<szBRName>KRISS Super V</szBRName>
 		<szBRDesc>The KRISS Super V is a new generation PDW with a very high rate of fire and due to a new recoil system very easy to control during burst fire. The KRISS makes good use of the old .45 ACP caliber.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4363</ubClassIndex>
@@ -91508,7 +91508,7 @@ the globe.</szItemDesc>
 		<szLongItemName>ST CPW 57</szLongItemName>
 		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6×30mm.</szItemDesc>
 		<szBRName>ST CPW 57</szBRName>
-		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6×30mm.</szBRDesc>
+		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4367</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -91753,7 +91753,7 @@ the globe.</szItemDesc>
 		<szLongItemName>ST CPW 46</szLongItemName>
 		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7×28mm.</szItemDesc>
 		<szBRName>ST CPW 46</szBRName>
-		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7×28mm.</szBRDesc>
+		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4375</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -92346,9 +92346,9 @@ the globe.</szItemDesc>
 		<uiIndex>4397</uiIndex>
 		<szItemName>OTs 23 Drotik</szItemName>
 		<szLongItemName>OTs 23 Drotik</szLongItemName>
-		<szItemDesc>The OTs 23 Drotik is a compact Machinepistol with a 3 round burst firing mode.</szItemDesc>
+		<szItemDesc>The OTs 23 Drotik is a compact machine pistol with a 3 round burst firing mode.</szItemDesc>
 		<szBRName>OTs 23 Drotik</szBRName>
-		<szBRDesc>The OTs 23 Drotik is a compact Machinepistol with a 3 round burst firing mode.</szBRDesc>
+		<szBRDesc>The OTs 23 Drotik is a compact machine pistol with a 3 round burst firing mode.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4397</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -98935,9 +98935,9 @@ the globe.</szItemDesc>
 		<uiIndex>4561</uiIndex>
 		<szItemName>CT-30</szItemName>
 		<szLongItemName>Taurus CT-30</szLongItemName>
-		<szItemDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus.  The weapon is based on the SIG-540 platform and is chambered in the.30 Carbine round.</szItemDesc>
+		<szItemDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus.  The weapon is based on the SIG-540 platform and is chambered in the .30 Carbine round.</szItemDesc>
 		<szBRName>Taurus CT-30</szBRName>
-		<szBRDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus. The weapon is based on the SIG-540 platform and is chambered in the.30 Carbine round.</szBRDesc>
+		<szBRDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus. The weapon is based on the SIG-540 platform and is chambered in the .30 Carbine round.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4561</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103174,7 +103174,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Hi-Point 1095TS</szLongItemName>
 		<szItemDesc>A cheap polymere semiauto rifle in 10mm Auto.</szItemDesc>
 		<szBRName>Hi-Point 1095TS</szBRName>
-		<szBRDesc>This new carbine chambered for the potent 10mm cartridge will make a lot of buyers happy,Tough, reliable and accurate, it fills the bill for a robust, reliable and accurate firearm that delivers excellent performance.</szBRDesc>
+		<szBRDesc>This new carbine chambered for the potent 10mm cartridge will make a lot of buyers happy. It fills the bill for a robust, reliable and accurate firearm that delivers excellent performance.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4696</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -109874,7 +109874,7 @@ the globe.</szItemDesc>
 		<szLongItemName>FR-F2</szLongItemName>
 		<szItemDesc>This ambitious sniper rifle fires 7.62mm NATO rounds very accurately due to its bolt action and thermal shielded barrel.</szItemDesc>
 		<szBRName>FR-F2</szBRName>
-		<szBRDesc>The deadliest French representative since Napoleon, albeit completely opposite in its stature.  This ambitious sniper rifle fires 7.62mm NATO rounds very accurately due to its bolt action and thermal shielded barrel.</szBRDesc>
+		<szBRDesc>The deadliest French representative since Napoleon, albeit completely opposite in its stature. This ambitious sniper rifle fires 7.62mm NATO rounds very accurately due to its bolt action and thermal shielded barrel.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4915</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -112611,7 +112611,7 @@ the globe.</szItemDesc>
 		<szLongItemName>AI AWM</szLongItemName>
 		<szItemDesc>This rifle will give you delusions of divinity on the battlefield. If you're looking for a sniper system that redefines the term "HEADSHOT!", then look no further.</szItemDesc>
 		<szBRName>AI AWM</szBRName>
-		<szBRDesc>Designed for extreme range in Arctic environments, the AWM is the last word in any long range engagement - and we do mean any. Firing the incredibly powerful .338 Lapua, this rifle's remarkable performance is rivaled only by it's remarkable pricetag.</szBRDesc>
+		<szBRDesc>Designed for extreme range in Arctic environments, the AWM is the last word in any long-range engagement - and we do mean any. Firing the incredibly powerful .338 Lapua, this rifle's remarkable performance is rivaled only by its remarkable price tag.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5021</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -113827,9 +113827,9 @@ the globe.</szItemDesc>
 	<ITEM>
 		<uiIndex>5076</uiIndex>
 		<szItemName>M82A1 .416</szItemName>
-		<szLongItemName>Barret M82A1 .416</szLongItemName>
+		<szLongItemName>Barrett M82A1 .416</szLongItemName>
 		<szItemDesc>With enhanced accuracy and stability, not to mention a significantly higher muzzle velocity, the .416 offers incredible long-range precision.</szItemDesc>
-		<szBRName>Barret M82A1 .416</szBRName>
+		<szBRName>Barrett M82A1 .416</szBRName>
 		<szBRDesc>Perfection isn’t accomplished overnight. Nowhere is this more apparent than in the Model 82A1. For more than two decades, this semi-automatic series rifle has been carefully honed, studied and then refined again. The result is a feat of engineering so impossibly precise, it’s hard to believe it’s man-made.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5076</ubClassIndex>
@@ -113873,7 +113873,7 @@ the globe.</szItemDesc>
 		<szLongItemName>McMillan TAC-416</szLongItemName>
 		<szItemDesc>Built on the same platform as the renowned TAC-50 rifle currently deployed by military services around the world, the TAC-416 is chambered in the .416 Barrett.</szItemDesc>
 		<szBRName>McMillan TAC-416</szBRName>
-		<szBRDesc>Built on the same platform as the renowned TAC-50 rifle currently deployed by military services around the world, the TAC-416 is chambered in the .416 Barrett. The .416 Barrett is based on a shortened 50 BMG case with a .416 caliber bullet and is intended to provide superior long-range ballistic performance.</szBRDesc>
+		<szBRDesc>Built on the same platform as the renowned TAC-50 rifle currently deployed by military services around the world, the TAC-416 is chambered in the .416 Barrett.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5077</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -132021,9 +132021,9 @@ the globe.</szItemDesc>
 		<uiIndex>5481</uiIndex>
 		<szItemName>AAC Honey Badger</szItemName>
 		<szLongItemName>AAC Honey Badger</szLongItemName>
-		<szItemDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it's packs the punch of an assault rifle.</szItemDesc>
+		<szItemDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it packs the punch of an assault rifle.</szItemDesc>
 		<szBRName>AAC Honey Badger</szBRName>
-		<szBRDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it's packs the punch of an assault rifle.</szBRDesc>
+		<szBRDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it packs the punch of an assault rifle.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5481</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -132791,7 +132791,7 @@ the globe.</szItemDesc>
 		<szLongItemName>H.C.A.R.</szLongItemName>
 		<szItemDesc>Overkill? This isn't a game of kicking the Ouphe.</szItemDesc>
 		<szBRName>H.C.A.R.</szBRName>
-		<szBRDesc>This modernized version of the BAR is known as the Heavy Combat Assault Rifle. BAR for the 21st Century, Along with all the complexity that the 21st century has to offer.  The Hydraulics in the stock work with your shoulder to ensure accuracy even under full auto. Extra hydraulic fluid not included.</szBRDesc>
+		<szBRDesc>This modernized version of the BAR is known as the Heavy Combat Assault Rifle. BAR for the 21st Century, along with all the complexity that the 21st century has to offer. The Hydraulics in the stock work with your shoulder to ensure accuracy even under full auto.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5497</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -133591,7 +133591,7 @@ the globe.</szItemDesc>
 		<szLongItemName>FN Minimi SPW</szLongItemName>
 		<szItemDesc>The FN Minimi SPW (Special Purpose Weapon) is a lighter version of the standard Minimi, with Para type buttstock and rail adapters.</szItemDesc>
 		<szBRName>FN Minimi SPW</szBRName>
-		<szBRDesc>The Special Forces version of the Minmi is smaller, lighter and easier to use, but can still kick major ass in every situation.</szBRDesc>
+		<szBRDesc>The Special Forces version of the Minimi is smaller, lighter and easier to use, but can still kick major ass in every situation.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5517</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -136277,7 +136277,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Bren LMG</szLongItemName>
 		<szItemDesc>A solid magazine-fed LMG. The Bren has always been popular with British troops, who respected the Bren for its reliability and combat effectiveness.</szItemDesc>
 		<szBRName>Bren LMG</szBRName>
-		<szBRDesc>The classic Commonwealth WW II era LMG, the Bren even saw service in the Falklands. It's reliable, comparably light-weight and accurate. Quite a bargain at it's price.</szBRDesc>
+		<szBRDesc>The classic Commonwealth WW II era LMG, the Bren even saw service in the Falklands. It's reliable, comparably light-weight and accurate. Quite a bargain at its price.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5586</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -203554,7 +203554,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box 12g HP</szLongItemName>
 		<szItemDesc>These hollowpoint slugs combine excellent accuracy with superior stopping power.</szItemDesc>
 		<szBRName>Box 12g HP</szBRName>
-		<szBRDesc>These hollowpoint slugs combine excellent accuracy with superior stopping power. Save 10 percent on buying this box with 25 rounds.</szBRDesc>
+		<szBRDesc>These hollow point slugs combine excellent accuracy with superior stopping power. Save 10 percent on buying this box with 25 rounds.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>631</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
@@ -203582,7 +203582,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box 12g Piranha</szLongItemName>
 		<szItemDesc>These rounds contain dozens of razor sharp steel tacks that blast out at high velocity which virtually guarantees that there will be no response from the perpetrator.</szItemDesc>
 		<szBRName>Box 12g Piranha</szBRName>
-		<szBRDesc>These rounds contain dozens of razor sharp steel tacks that blast out at high velocity which virtually guarantees that there will be no response from the perpetrator. Nasty on short  Save 10 percent on buying this box with 25 rounds.</szBRDesc>
+		<szBRDesc>These rounds contain dozens of razor-sharp steel tacks that blast out at high velocity which virtually guarantees that there will be no response from the perpetrator. Save 10 percent on buying this box with 25 rounds.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>637</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
@@ -203796,9 +203796,9 @@ the globe.</szItemDesc>
 		<uiIndex>8148</uiIndex>
 		<szItemName>Box 12.3x50 FL</szItemName>
 		<szLongItemName>Box 12.3x50 Flechette</szLongItemName>
-		<szItemDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size.. Literally.</szItemDesc>
+		<szItemDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size... Literally.</szItemDesc>
 		<szBRName>Box 12.3x50 Flechette</szBRName>
-		<szBRDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size.. Literally.</szBRDesc>
+		<szBRDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size... Literally.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>1497</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -204183,7 +204183,7 @@ the globe.</szItemDesc>
 		<szItemName>Box 5.45x39</szItemName>
 		<szLongItemName>Box 5.45x39</szLongItemName>
 		<szItemDesc>This box contains commercial 5.45x39mm ball ammunition.</szItemDesc>
-		<szBRName>Box 5.45x39 AP</szBRName>
+		<szBRName>Box 5.45x39</szBRName>
 		<szBRDesc>This box contains commercial 5.45x39mm ball ammunition.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>699</ubClassIndex>
@@ -207679,9 +207679,9 @@ the globe.</szItemDesc>
 		<uiIndex>8295</uiIndex>
 		<szItemName>Box 40mm Buckshot</szItemName>
 		<szLongItemName>Box 40mm Buckshot</szLongItemName>
-		<szItemDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devestating in close quarters.</szItemDesc>
+		<szItemDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devastating in close quarters.</szItemDesc>
 		<szBRName>Box 40mm Buckshot</szBRName>
-		<szBRDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devestating in close quarters.</szBRDesc>
+		<szBRDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devastating in close quarters.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>1952</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -207704,9 +207704,9 @@ the globe.</szItemDesc>
 		<uiIndex>8296</uiIndex>
 		<szItemName>Box 40mm Flechette</szItemName>
 		<szLongItemName>Box 40mm Flechette</szLongItemName>
-		<szItemDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devestating 10 grain steel flechette darts.</szItemDesc>
+		<szItemDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devastating 10 grain steel flechette darts.</szItemDesc>
 		<szBRName>Box 40mm Flechette</szBRName>
-		<szBRDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devestating 10 grain steel flechette darts.</szBRDesc>
+		<szBRDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devastating 10 grain steel flechette darts.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>1953</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
